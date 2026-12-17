@@ -1,6 +1,6 @@
 # Banking Management System 
 # Project Description
--A web Application to manage bank accounts transctions deposits and wichdrawals developed as part of a TY BCS 
+A web Application to manage bank accounts transctions deposits and wichdrawals developed as part of a TY BCS 
 ## Team Members
 - Shivam (product Owner
 - ujjwal (Developer)
