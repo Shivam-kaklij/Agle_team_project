@@ -7,7 +7,7 @@
 - nitin (Developer)
 - shivam (Tester)
 
-##Tools and Technologies 
+#Tools and Technologies 
 - python
 - HTML ,CSS JAVASCRIPT
 - SQLite 
